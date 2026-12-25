@@ -1,46 +1,31 @@
+# Auto-Assign Customer Group: free PrestaShop module
 
----
+Adds every new customer to the **Visitor** group as a second group when they register, next to the default Customer group.
 
-# PrestaShop Auto-Assign Customer Group Module
+## Why use it
 
-### Compatible with PrestaShop 1.6 to 8.2
+Group prices, category access and cart rules set for the Visitor group stop applying once somebody creates an account. With this module new customers keep them.
 
-## Description
+## What it does
 
-This module automatically assigns a specific customer group to new customers upon registration. It simplifies the process of categorizing users and can be beneficial for stores with multiple customer groups, ensuring that new registrants are automatically placed in a pre-defined group.
+- Runs when a customer creates an account.
+- Adds the Visitor group (group ID 1, the PrestaShop default). The customer's default group does not change.
+- Existing customers are not changed.
 
-## Features
-
-- Automatically assigns a visitor group to new customers when they register.
-- Compatible with PrestaShop versions 1.6 to 8.2.
-- Easy configuration through the PrestaShop back office.
-- Supports multi-store environments.
+There is nothing to configure.
 
 ## Installation
 
-1. Download the module from this repository.
-2. In your PrestaShop back office, go to **Modules and Services**.
-3. Click **Add a new module**.
-4. Upload the module zip file.
-5. Search for **Auto-Assign Customer Group** and click **Install**.
-6. After installation, configure the module to select the desired customer group for new users.
-
-## Usage
-
-Once the module is installed and configured, it will automatically assign the selected visitor group to new customers upon registration. No further actions are required.
-
-## Configuration
-
-1. Go to the module's configuration page after installation.
-2. Select the customer group that you want to assign to new customers.
-3. Save your settings.
+1. Download `assigncustomergroup-1.0.0.zip` from the [latest release](https://github.com/iamshoaibktk/assigncustomergroup/releases/latest).
+2. Go to **Modules > Module Manager > Upload a module** and upload the zip.
 
 ## Compatibility
 
-- **PrestaShop 1.6** to **PrestaShop 8.2**
+- PrestaShop 1.6, 1.7, 8 and 9
+- Tested on PrestaShop 9.2.2
 
 ## Support
 
-If you encounter any issues or have questions, feel free to open an issue in this repository or contact the module developer.
+Questions, help with installation or a custom PrestaShop module: iamshoaibktk@gmail.com, [WhatsApp +92 345 9016286](https://wa.me/923459016286) or [Fiverr](https://www.fiverr.com/shoaibktk). For bugs, open an issue in this repository.
 
----
+More free modules and themes: https://github.com/iamshoaibktk
